@@ -1,0 +1,50 @@
+{
+  "name": "@mockupdesk/pod-print-spec-presets",
+  "version": "1.0.0",
+  "description": "Verified 300 DPI Print-on-Demand (POD) pixel dimension specs & zero-dependency DPI checker for T-shirts, hoodies, mugs, 20oz tumblers, caps, totes, pillows, and posters.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./specs/pod-print-specs.json": "./specs/pod-print-specs.json",
+    "./specs/listing-ratios.json": "./specs/listing-ratios.json"
+  },
+  "bin": {
+    "pod-dpi": "./bin/pod-dpi.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "print-on-demand",
+    "pod",
+    "300-dpi",
+    "dpi-calculator",
+    "dtg",
+    "dtf",
+    "sublimation",
+    "printify",
+    "printful",
+    "amazon-merch",
+    "etsy",
+    "ecommerce",
+    "prepress"
+  ],
+  "homepage": "https://mockupdesk.com/tools/pod-print-size-dpi-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mockupdesk/pod-print-spec-presets.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mockupdesk/pod-print-spec-presets/issues"
+  },
+  "author": "MockupDesk (https://mockupdesk.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
