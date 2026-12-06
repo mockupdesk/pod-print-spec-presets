@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1:1",
+    "label": "1:1 Square HD",
+    "widthPx": 2000,
+    "heightPx": 2000,
+    "recommendedFit": "smart_studio_pad",
+    "notes": "Universal high-resolution square catalog image supporting hover zoom."
+  },
+  {
+    "id": "4:5",
+    "label": "4:5 Vertical Portrait",
+    "widthPx": 1600,
+    "heightPx": 2000,
+    "recommendedFit": "smart_studio_pad",
+    "notes": "Mobile-first vertical storefront & social carousel aspect ratio."
+  },
+  {
+    "id": "3:4",
+    "label": "3:4 Editorial Portrait",
+    "widthPx": 1800,
+    "heightPx": 2400,
+    "recommendedFit": "smart_studio_pad",
+    "notes": "Tall editorial apparel grid & lookbook listing ratio."
+  },
+  {
+    "id": "4:3",
+    "label": "4:3 Landscape Gallery",
+    "widthPx": 2400,
+    "heightPx": 1800,
+    "recommendedFit": "smart_studio_pad",
+    "notes": "Wide horizontal listing card ratio; use studio padding to prevent sleeve/collar cropping."
+  },
+  {
+    "id": "9:16",
+    "label": "9:16 Tall Vertical",
+    "widthPx": 1440,
+    "heightPx": 2560,
+    "recommendedFit": "smart_studio_pad",
+    "notes": "Vertical video cover, Story, Reel & Pin card format."
+  }
+]
